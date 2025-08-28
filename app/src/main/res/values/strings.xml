@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">Potted Plants SL</string>
+
+    <!-- Login Activity -->
+    <string name="welcome_message">Welcome to Potted Plants SL</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_button">Login</string>
+    <string name="or_text">or</string>
+    <string name="sign_up_prompt">Don\'t have an account? Sign Up</string>
+
+    <!-- Signup Activity -->
+    <string name="create_account">Create Account</string>
+    <string name="first_name_hint">First Name</string>
+    <string name="last_name_hint">Last Name</string>
+    <string name="password_requirements_title">Password Requirements</string>
+    <string name="password_requirement_1">>At least 8 charactors</string>
+    <string name="password_requirement_2">>One Uppercase letter</string>
+    <string name="password_requirement_3">>One Lowercase letter</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="login_prompt">Already have an account? Login</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_instructions">Enter your email and we\'ll send you a mail to reset your password</string>
+    <string name="reset_password_button">Reset Password</string>
+    <string name="return_to_login">Return to Login</string>
+
+    <!-- Onboarding Screens -->
+    <string name="skip_text">skip</string>
+    <string name="onboarding1_title">Welcome to Potted Plants SL</string>
+    <string name="onboarding1_description">Discover and shop for the best potted plants to bring nature into your space</string>
+    <string name="next_button">Next</string>
+    <string name="onboarding2_title">Easy &amp; Secure Shopping</string>
+    <string name="onboarding2_description">Browse,buy, and get potted plants delivered straight to your door with hassle-free checkout</string>
+    <string name="start_exploring_button">Start Exploring</string>
+
+    <!-- Main Screen -->
+    <string name="user_greeting">Hiran Mendis!</string>
+    <string name="bussiness_name">Potted Plants Sl</string>
+    <string name="search_hint">Search</string>
+    <string name="special_offers">Special Offers</string>
+    <string name="see_all">See All</string>
+    <string name="filter_all">All</string>
+    <string name="filter_indoor">Indoor Plants</string>
+    <string name="filter_outdoor">Outdoor Plants</string>
+
+    <!-- Product View -->
+    <string name="available_text"> available</string>
+    <string name="indoor_plant">Indoor Plant</string>
+    <string name="height_text">Height 7 inch</string>
+    <string name="pot_width">Pot width 12.5 cm</string>
+    <string name="pot_height">Pot height 9.5 cm</string>
+    <string name="watering_instructions">You need to watering daily to the plant</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="buy_now">Buy Now</string>
+
+    <!-- Cart -->
+    <string name="my_cart">My Cart</string>
+    <string name="remove_text">Remove</string>
+    <string name="plus_sign">+</string>
+    <string name="minus_sign">-</string>
+    <string name="delivery_text">Delivery</string>
+    <string name="total_text">Total</string>
+    <string name="checkout_button">Checkout</string>
+
+    <!-- Order Summary -->
+    <string name="order_summary_title">Order Summary</string>
+    <string name="order_price">OrderRs.1500.00</string>
+    <string name="delivery_price">Delivery Rs.400.00</string>
+    <string name="total_price">Total: Rs.1900.00</string>
+    <string name="delivery_estimate">(Estimated delivery time: 2 days)</string>
+    <string name="payment_methods">Payment methods</string>
+    <string name="cash_on_delivery">Cash on delivery</string>
+    <string name="online_transfer">Online transfer</string>
+    <string name="buy_now_button">Buy Now</string>
+
+    <!-- Card Details -->
+    <string name="add_debit_card">Add Debit Card</string>
+    <string name="card_number_hint">Card Number</string>
+    <string name="expiry_date_hint">MM/YY</string>
+    <string name="cvv_hint">CVV</string>
+    <string name="cardholder_name_hint">Cardholder Name</string>
+    <string name="save_card_text">Save this card for future payments</string>
+    <string name="debit_card_text">Debit card\n\n4598 **** **** 8347</string>
+    <string name="pay_now">Pay Now</string>
+
+    <!-- Payment Success -->
+    <string name="payment_success">Payment Success!</string>
+    <string name="payment_success_message">The receipt has been sent to your email. Thank you for ordering with us.</string>
+    <string name="back_to_shopping">Back to shopping</string>
+
+    <!-- Thank You -->
+    <string name="order_confirmed">Order Confirmed!</string>
+    <string name="thank_you_message">Order details will send to your mail.\nThank you for ordering with us.</string>
+
+    <!-- Profile -->
+    <string name="full_name">Full Name</string>
+    <string name="delivery_address">Delivery Address</string>
+    <string name="email_label">Email</string>
+    <string name="phone_number">Phone number</string>
+    <string name="payment_details">Payment Details ></string>
+    <string name="order_history">Order history ></string>
+    <string name="edit_profile_button">Edit Profile</string>
+    <string name="logout_button">Log Out</string>
+
+    <!-- Edit Profile -->
+    <string name="edit_profile_title">Edit profile</string>
+    <string name="save_button">Save</string>
+</resources>

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/signup_background"
+    android:gravity="center"
+    android:backgroundTint="#8BD38E"
+    android:padding="16dp"
+    tools:context=".SignUpActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/logo"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="@string/create_account"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/first_name_hint"
+            android:textAlignment="textStart"
+            android:textColor="@color/black"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:hint="First Name"
+            android:textColor="@color/ash"
+            android:textColorHint="@color/ash"
+            android:textSize="18sp"
+            android:background="@drawable/rounded_cornner"
+            android:padding="10dp"
+            android:inputType="text"
+            android:id="@+id/firstname_input"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/last_name_hint"
+            android:textAlignment="textStart"
+            android:textColor="@color/black"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:hint="Last Name"
+            android:textColor="@color/ash"
+            android:textColorHint="@color/ash"
+            android:textSize="18sp"
+            android:background="@drawable/rounded_cornner"
+            android:padding="10dp"
+            android:id="@+id/lastname_input"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/email_hint"
+            android:textAlignment="textStart"
+            android:textColor="@color/black"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:hint="Email"
+            android:textColor="@color/ash"
+            android:textColorHint="@color/ash"
+            android:textSize="18sp"
+            android:background="@drawable/rounded_cornner"
+            android:padding="10dp"
+            android:id="@+id/enail_input"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/password_hint"
+            android:textAlignment="textStart"
+            android:textColor="@color/black"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:hint="Password"
+            android:textColor="@color/ash"
+            android:textColorHint="@color/ash"
+            android:textSize="18sp"
+            android:background="@drawable/rounded_cornner"
+            android:padding="10dp"
+            android:inputType="textPassword"
+            android:id="@+id/password_input"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="@string/password_requirements_title"
+            android:textAlignment="textStart"
+            android:textColor="@color/black"
+            android:textStyle="bold"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_marginTop="5dp"
+            android:text="@string/password_requirement_1"
+            android:textAlignment="textStart" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="@string/password_requirement_2"
+            android:textAlignment="textStart" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="@string/password_requirement_3"
+            android:textAlignment="textStart" />
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/signup_button"
+            android:backgroundTint="@color/blue"
+            android:padding="14dp"
+            android:layout_marginTop="32dp"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:id="@+id/login_btn"/>
+
+
+        <TextView
+            android:id="@+id/tvLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/login_prompt"
+            android:textColor="@android:color/holo_blue_dark"
+            android:textStyle="bold"
+            android:paddingTop="16dp"/>
+
+    </LinearLayout>
+
+
+</LinearLayout>

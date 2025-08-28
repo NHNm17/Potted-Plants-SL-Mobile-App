@@ -1,0 +1,64 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:backgroundTint="#68CE6D"
+    android:background="@color/white">
+
+    <!-- Success Message Card -->
+    <LinearLayout
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:background="@drawable/rounded_card"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Success Icon -->
+        <ImageView
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/ic_success"
+            android:contentDescription="Success Icon"
+            android:layout_gravity="center" />
+
+        <!-- Success Message -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Order Confirmed!"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:textColorHint="@color/black"
+            android:textColor="@android:color/black"
+            android:layout_gravity="center"
+            android:paddingTop="10dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Order details will send to your mail.\nThank you for ordering with us."
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:paddingHorizontal="10dp"/>
+
+    </LinearLayout>
+
+    <!-- Back to Shopping Button -->
+    <Button
+        android:id="@+id/btnBackToShopping"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back to shopping"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/green"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="10dp"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>
